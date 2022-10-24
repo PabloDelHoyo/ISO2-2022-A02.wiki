@@ -4,7 +4,7 @@ Our team is comprised of five equally skilled software engineers.
 **TODO:** Establish roles
 
 # 2. FUNCTIONAL REQUIREMENTS AND USE CASES
-## 2.1 Costumer needs
+## 2.1 Customer needs
 This is what our customer wants Pilgrimfy to do
 
 1.*Business owners (BO) *
