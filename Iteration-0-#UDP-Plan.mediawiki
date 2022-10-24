@@ -1,0 +1,58 @@
+# 1. ORGANIZATION AND ROLES
+Our team is comprised of five equally skilled software engineers.
+
+**TODO:** Establish roles
+
+# 2. FUNCTIONAL REQUIREMENTS AND USE CASES
+## 2.1 Costumer needs
+This is what our customer wants Pilgrimfy to do
+
+1.*Business owners (BO) *
+* FR.BO.01. Add, edit, delete and display business related information
+* FR.BO.02. Read and respond to pilgrim comments
+* FR.BO.03.  Make offers to the most active pilgrims on the network
+
+2.*Pilgrims*
+* FR.P.01. Plan the stages
+* FR.P.02. Display information on the different paths
+* FR.P.03. Search for a specific type of resource close to the current position
+* FR.P.04. Display information about current and future stages
+* FR.P.05. Create a blog of the route
+* FR.P.06. Add comments to the businesses
+
+3.*Administrators*
+* FR.A.01. Number of businesses on Pilgrimfy|
+* FR.A.02. Number of pilgrims who have used and are using the application
+* FR.A.03. Number of pilgrims happy with the services (4 / 5 stars)
+* FR.A.04. Analysis of the most important reviews from pilgrims about businesses
+
+## 2.2 Functional requirements
+With the above information, we can obtain the functional requirements
+
+**Business owner**
+|FR|Name|
+|--|----|
+|FR.BO.01|Business information management|
+|FR.BO.01|Communication with pilgrims|
+|FR.BO.01|Making offers to pilgrims|
+
+**Pilgrims**
+|FR|Name|
+|--|----|
+|FR.P.01|Login and registration|
+|FR.P.02|Route management|
+|FR.P.03|Searching near businesses|
+|FR.P.04|Creating the blog|
+|FR.P.05|Rating the businesses|
+
+**Administrators**
+|FR|Name|
+|--|----|
+|FR.A.01| Statistics generation and analysis
+
+## 2.2 Priorities assignment
+We created a dependency graph for the requirements to assign the priorities accordingly
+
+![base](https://user-images.githubusercontent.com/115180726/197401243-67e1058c-ee8c-45c7-8cbd-0d4da873bb4b.png)
+
+Using the core idea of [Kahn's algorithm](https://en.wikipedia.org/wiki/Topological_sorting#Kahn's_algorithm), we set the priorities.
