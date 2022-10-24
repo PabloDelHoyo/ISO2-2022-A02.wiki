@@ -7,12 +7,12 @@ Our team is comprised of five equally skilled software engineers.
 ## 2.1 Customer needs
 This is what our customer wants Pilgrimfy to do
 
-1.*Business owners (BO) *
+1. *Business owners (BO)*
 * FR.BO.01. Add, edit, delete and display business related information
 * FR.BO.02. Read and respond to pilgrim comments
 * FR.BO.03.  Make offers to the most active pilgrims on the network
 
-2.*Pilgrims*
+2. *Pilgrims*
 * FR.P.01. Plan the stages
 * FR.P.02. Display information on the different paths
 * FR.P.03. Search for a specific type of resource close to the current position
@@ -20,7 +20,7 @@ This is what our customer wants Pilgrimfy to do
 * FR.P.05. Create a blog of the route
 * FR.P.06. Add comments to the businesses
 
-3.*Administrators*
+3. *Administrators*
 * FR.A.01. Number of businesses on Pilgrimfy|
 * FR.A.02. Number of pilgrims who have used and are using the application
 * FR.A.03. Number of pilgrims happy with the services (4 / 5 stars)
