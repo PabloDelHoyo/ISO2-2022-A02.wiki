@@ -56,3 +56,57 @@ We created a dependency graph for the requirements to assign the priorities acco
 ![base](https://user-images.githubusercontent.com/115180726/197401243-67e1058c-ee8c-45c7-8cbd-0d4da873bb4b.png)
 
 Using the core idea of [Kahn's algorithm](https://en.wikipedia.org/wiki/Topological_sorting#Kahn's_algorithm), we set the priorities.
+
+# 3. Use Case Diagrams
+
+# 4. Time Estimation
+To estimate the time needed for developing our software, we will create 4 tables: one for server-side application, one for pilgrims, the other one for business owners and last but not least: for application owner. Then we will sum all values in another table.
+
+## 4.1 Server estimation
+|FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
+|--|--|----|--------|----|--------|------|--------------|-------|
+|FR.1|UC1|Business information management|||||||
+|FR.2|UC2|Communication with pilgrims|||||||
+|FR.3|UC3|Making offers to pilgrims|||||||
+|FR.4|UC4|Login and registration|||||||
+|FR.5|UC5|Route management|||||||
+|FR.6|UC6|Searching near businesses|||||||
+|FR.7|UC7|Creating the blog|||||||
+|FR.8|UC8|Rating the businesses|||||||
+|FR.9|UC9|Statistics generation and analysis|||||||
+
+## 4.2 Pilgrims estimation (client)
+|FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
+|--|--|----|--------|----|--------|------|--------------|-------|
+|FR.4|UC4|Login and registration|||||||
+|FR.5|UC5|Route management|||||||
+|FR.6|UC6|Searching near businesses|||||||
+|FR.7|UC7|Creating the blog|||||||
+|FR.8|UC8|Rating the businesses|||||||
+
+## 4.3 Business owners estimation (client)
+|FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
+|--|--|----|--------|----|--------|------|--------------|-------|
+|FR.1|UC1|Business information management|||||||
+|FR.2|UC2|Communication with pilgrims|||||||
+|FR.3|UC3|Making offers to pilgrims|||||||
+|FR.4|UC4|Login and registration|||||||
+
+## 4.4 Application owner estimation (client)
+|FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
+|--|--|----|--------|----|--------|------|--------------|-------|
+|FR.4|UC4|Login and registration|||||||
+|FR.9|UC9|Statistics generation and analysis|||||||
+
+## 4.5 Overall estimation
+|FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
+|--|--|----|--------|----|--------|------|--------------|-------|
+|FR.1|UC1|Business information management|||||||
+|FR.2|UC2|Communication with pilgrims|||||||
+|FR.3|UC3|Making offers to pilgrims|||||||
+|FR.4|UC4|Login and registration|||||||
+|FR.5|UC5|Route management|||||||
+|FR.6|UC6|Searching near businesses|||||||
+|FR.7|UC7|Creating the blog|||||||
+|FR.8|UC8|Rating the businesses|||||||
+|FR.9|UC9|Statistics generation and analysis|||||||
