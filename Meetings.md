@@ -7,3 +7,8 @@ This meeting served as an opportunity for the team members to introduce themselv
 Duration: 20 minutes
 
 This time, we carefully read the provided requirement analysis in natural language and wrote down all functional requirements. Then we group them into bigger ones in order to have a one to one mapping between functional requirements and use cases. Finally, we identified the dependencies between the requirements and, as a consequence, produced a dependency graph to help us assign a priority to each one. We also decided that, for the next meeting, we will estimate the time it may take to implement each use case and assign each one to an iteration.
+
+# MEETING #2 (08/11/2022)
+Duration: 30 minutes
+
+It was the first meeting after the break caused by holidays (Santa Tecla and All Saints Day). We've discussed parts we've managed to do up to this point and made an outline of tasks, which we are supposed to do this week. It includes creating use case diagrams, deciding how much time do we need for each Functional Requirement and how much money will our project cost. 
