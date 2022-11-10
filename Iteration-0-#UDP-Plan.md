@@ -110,3 +110,5 @@ To estimate the time needed for developing our software, we will create 4 tables
 |FR.7|UC7|Creating the blog|||||||
 |FR.8|UC8|Rating the businesses|||||||
 |FR.9|UC9|Statistics generation and analysis|||||||
+
+# 5. UDP Budget
