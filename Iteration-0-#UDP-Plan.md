@@ -50,7 +50,10 @@ With the above information, we can obtain the functional requirements
 |--|----|
 |FR.A.01| Statistics generation and analysis
 
-## 2.2 Priorities assignment
+## 2.2 Assumptions
+We have decided that there is going to be one functional requirement for each use case. Moreover, our intention is that every iteration is used to develop one use case.
+
+## 2.3 Priorities assignment
 We created a dependency graph for the requirements to assign the priorities accordingly
 
 ![base](https://user-images.githubusercontent.com/115180726/197401243-67e1058c-ee8c-45c7-8cbd-0d4da873bb4b.png)
