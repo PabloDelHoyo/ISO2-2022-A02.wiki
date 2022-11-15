@@ -32,23 +32,23 @@ With the above information, we can obtain the functional requirements
 **Business owner**
 |FR|Name|
 |--|----|
-|FR.1|Business information management|
-|FR.2|Communication with pilgrims|
-|FR.3|Making offers to pilgrims|
+|FR.BO.01|Business information management|
+|FR.BO.01|Communication with pilgrims|
+|FR.BO.01|Making offers to pilgrims|
 
 **Pilgrims**
 |FR|Name|
 |--|----|
-|FR.4|Login and registration|
-|FR.5|Route management|
-|FR.6|Searching near businesses|
-|FR.7|Creating the blog|
-|FR.8|Rating the businesses|
+|FR.P.01|Login and registration|
+|FR.P.02|Route management|
+|FR.P.03|Searching near businesses|
+|FR.P.04|Creating the blog|
+|FR.P.05|Rating the businesses|
 
 **Administrators**
 |FR|Name|
 |--|----|
-|FR.A.9| Statistics generation and analysis
+|FR.A.01| Statistics generation and analysis
 
 ## 2.2 Priorities assignment
 We created a dependency graph for the requirements to assign the priorities accordingly
