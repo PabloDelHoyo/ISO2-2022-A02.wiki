@@ -68,39 +68,39 @@ To estimate the time needed for developing our software, we will create 4 tables
 
 ## 4.1 Server estimation
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
-|--|--|----|--------|----|--------|------|--------------|-------|
-|FR.1|UC1|Business information management|||||||
-|FR.2|UC2|Communication with pilgrims|||||||
-|FR.3|UC3|Making offers to pilgrims|||||||
-|FR.4|UC4|Login and registration|||||||
-|FR.5|UC5|Route management|||||||
-|FR.6|UC6|Searching near businesses|||||||
-|FR.7|UC7|Creating the blog|||||||
-|FR.8|UC8|Rating the businesses|||||||
-|FR.9|UC9|Statistics generation and analysis|||||||
+|--|--|----|--------|:----:|:--------:|:------:|:--------------:|:-------:|
+|FR.1|UC1|Business information management|1||||||
+|FR.2|UC2|Communication with pilgrims|2||||||
+|FR.3|UC3|Making offers to pilgrims|4||||||
+|FR.4|UC4|Login and registration|2||||||
+|FR.5|UC5|Route management|1||||||
+|FR.6|UC6|Searching near businesses|2||||||
+|FR.7|UC7|Creating the blog|2||||||
+|FR.8|UC8|Rating the businesses|2||||||
+|FR.9|UC9|Statistics generation and analysis|3||||||
 
 ## 4.2 Pilgrims estimation (client)
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
 |--|--|----|--------|----|--------|------|--------------|-------|
-|FR.4|UC4|Login and registration|||||||
-|FR.5|UC5|Route management|||||||
-|FR.6|UC6|Searching near businesses|||||||
-|FR.7|UC7|Creating the blog|||||||
-|FR.8|UC8|Rating the businesses|||||||
+|FR.4|UC4|Login and registration|2||||||
+|FR.5|UC5|Route management|1||||||
+|FR.6|UC6|Searching near businesses|2||||||
+|FR.7|UC7|Creating the blog|2||||||
+|FR.8|UC8|Rating the businesses|2||||||
 
 ## 4.3 Business owners estimation (client)
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
 |--|--|----|--------|----|--------|------|--------------|-------|
-|FR.1|UC1|Business information management|||||||
-|FR.2|UC2|Communication with pilgrims|||||||
-|FR.3|UC3|Making offers to pilgrims|||||||
-|FR.4|UC4|Login and registration|||||||
+|FR.1|UC1|Business information management|2||||||
+|FR.2|UC2|Communication with pilgrims|2||||||
+|FR.3|UC3|Making offers to pilgrims|1||||||
+|FR.4|UC4|Login and registration|2||||||
 
 ## 4.4 Application owner estimation (client)
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
 |--|--|----|--------|----|--------|------|--------------|-------|
-|FR.4|UC4|Login and registration|||||||
-|FR.9|UC9|Statistics generation and analysis|||||||
+|FR.4|UC4|Login and registration|1||||||
+|FR.9|UC9|Statistics generation and analysis|2||||||
 
 ## 4.5 Overall estimation
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
