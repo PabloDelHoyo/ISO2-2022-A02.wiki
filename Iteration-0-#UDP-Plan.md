@@ -91,16 +91,16 @@ To estimate the time needed for developing our software, we will create 4 tables
 ## 4.3 Business owners estimation (client)
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
 |--|--|----|:--------:|:----:|:--------:|:------:|:--------------:|:-------:|
-|FR.1|UC1|Business information management|2||||||
-|FR.2|UC2|Communication with pilgrims|2||||||
-|FR.3|UC3|Making offers to pilgrims|1||||||
-|FR.4|UC4|Login and registration|2||||||
+|FR.1|UC1|Business information management|2|1|3|4|5|3|
+|FR.2|UC2|Communication with pilgrims|2|2|3|3|6.5|4|
+|FR.3|UC3|Making offers to pilgrims|1|2|3|3|5|3|
+|FR.4|UC4|Login and registration|2|1|1|2|3|2|
 
 ## 4.4 Application owner estimation (client)
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
 |--|--|----|:--------:|:----:|:--------:|:------:|:--------------:|:-------:|
-|FR.4|UC4|Login and registration|1||||||
-|FR.9|UC9|Statistics generation and analysis|2||||||
+|FR.4|UC4|Login and registration|1|1|1|2|3|2|
+|FR.9|UC9|Statistics generation and analysis|2|2|3|3.5|5|2|
 
 ## 4.5 Overall estimation
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
