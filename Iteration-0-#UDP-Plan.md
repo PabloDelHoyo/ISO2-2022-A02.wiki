@@ -104,7 +104,7 @@ To estimate the time needed for developing our software, we will create 4 tables
 
 ## 4.5 Overall estimation
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
-|--|--|----|--------|----|--------|------|--------------|-------|
+|--|--|----|:--------:|:----:|:--------:|:------:|:--------------:|:-------:|
 |FR.1|UC1|Business information management|1|3|4.5|7|9|6|
 |FR.2|UC2|Communication with pilgrims|2|4|5|6|11.5|8|
 |FR.3|UC3|Making offers to pilgrims|4|4|4.5|6.5|10|6.5|
