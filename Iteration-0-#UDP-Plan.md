@@ -64,7 +64,7 @@ Using the core idea of [Kahn's algorithm](https://en.wikipedia.org/wiki/Topologi
 # 3. Use Case Diagrams
 
 ![Pilgrimfy_admin](https://user-images.githubusercontent.com/115221495/202408140-d38273d5-5ec3-4ce8-bec5-d335727f6d8c.jpg)
-![Pilgrimfy_buss](https://user-images.githubusercontent.com/115221495/202408144-a6c8e73c-30de-4e65-ae22-4d8f97e2a85e.jpg)
+![Pilgrimfy_buss1](https://user-images.githubusercontent.com/115221495/202422739-824a2eef-7a68-47c5-8665-0a52783fdbbf.jpg)
 ![Pilgrimfy_prim](https://user-images.githubusercontent.com/115221495/202408146-377efeda-74e2-48a1-9c55-3ae4663e9b49.jpg)
 ![Pilgrimfy_user](https://user-images.githubusercontent.com/115221495/202408152-141baed9-f24a-47ad-a8c9-0102f9ae5606.jpg)
 
