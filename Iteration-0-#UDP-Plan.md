@@ -63,7 +63,11 @@ Using the core idea of [Kahn's algorithm](https://en.wikipedia.org/wiki/Topologi
 
 # 3. Use Case Diagrams
 
-![202328027-6675213c-383d-4eb0-8dab-3cbe20666d39](https://user-images.githubusercontent.com/102912954/202386095-da17ddd0-579f-4a07-b462-edc7835650aa.jpg)
+![Pilgrimfy_admin](https://user-images.githubusercontent.com/115221495/202408140-d38273d5-5ec3-4ce8-bec5-d335727f6d8c.jpg)
+![Pilgrimfy_buss](https://user-images.githubusercontent.com/115221495/202408144-a6c8e73c-30de-4e65-ae22-4d8f97e2a85e.jpg)
+![Pilgrimfy_prim](https://user-images.githubusercontent.com/115221495/202408146-377efeda-74e2-48a1-9c55-3ae4663e9b49.jpg)
+![Pilgrimfy_user](https://user-images.githubusercontent.com/115221495/202408152-141baed9-f24a-47ad-a8c9-0102f9ae5606.jpg)
+
 
 # 4. Time Estimation
 To estimate the time needed for developing our software, we will create 4 tables: one for server-side application, one for pilgrims, the other one for business owners and last but not least: for application owner. Then we will sum all values in another table.
