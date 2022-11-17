@@ -116,3 +116,4 @@ To estimate the time needed for developing our software, we will create 4 tables
 |FR.9|UC9|Statistics generation and analysis|3|4|5|7.5|8.5|4|
 
 # 5. UDP Budget
+![202328027-6675213c-383d-4eb0-8dab-3cbe20666d39](https://user-images.githubusercontent.com/102912954/202386095-da17ddd0-579f-4a07-b462-edc7835650aa.jpg)
