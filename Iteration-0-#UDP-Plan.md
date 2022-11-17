@@ -34,8 +34,8 @@ With the above information, we can obtain the functional requirements
 |FR|Name|
 |--|----|
 |FR.BO.01|Business information management|
-|FR.BO.01|Communication with pilgrims|
-|FR.BO.01|Making offers to pilgrims|
+|FR.BO.02|Communication with pilgrims|
+|FR.BO.03|Making offers to pilgrims|
 
 **Pilgrims**
 |FR|Name|
