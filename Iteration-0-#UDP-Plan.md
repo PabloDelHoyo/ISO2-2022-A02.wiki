@@ -66,7 +66,7 @@ The application will have a frontend and a backend. The frontend is the part of 
 it is sent to the backend where specific business rules decide how to update the system state. Once it processed, the frontend is updated according to the result obtained from the backend.
 
 This has a major consequence to the way the development is going to be: you don't need to have implemented all the backend logic to start working on the the frontend. What is only needed is an interface, that is, the set of rules that every client communicating with the backend
-must follow in order to perform actions on the system. Therefore, when making the planification, the first will consist on defining the set of methods the backend supports. Once we all have agreed on that, we can start working separately
+must follow in order to perform actions on the system. Therefore, when making the planification, the first step will consist on defining the set of methods the backend supports. Once we all have agreed on that, we can start working separately.
 
 # 4. Use Case Diagrams
 
