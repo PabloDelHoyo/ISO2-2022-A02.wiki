@@ -61,7 +61,14 @@ We created a dependency graph for the requirements to assign the priorities acco
 
 Using the core idea of [Kahn's algorithm](https://en.wikipedia.org/wiki/Topological_sorting#Kahn's_algorithm), we set the priorities.
 
-# 3. Use Case Diagrams
+# 3. Application architecture
+The application will have a frontend and a backend. The frontend is the part of the system which all users face. This corresponds mainly to the User Interface (UI). On the other hand, all the bussiness logic is found on the backend. Everytime a user does one action in the frontend, 
+it is sent to the backend where specific business rules decide how to update the system state. Once it processed, the frontend is updated according to the result obtained from the backend.
+
+This has a major consequence to the way the development is going to be: you don't need to have implemented all the backend logic to start working on the the frontend. What is only needed is an interface, that is, the set of rules that every client communicating with the backend
+must follow in order to perform actions on the system. Therefore, when making the planification, the first will consist on defining the set of methods the backend supports. Once we all have agreed on that, we can start working separately
+
+# 4. Use Case Diagrams
 
 ![Pilgrimfy_admin](https://user-images.githubusercontent.com/115221495/202408140-d38273d5-5ec3-4ce8-bec5-d335727f6d8c.jpg)
 ![Pilgrimfy_user](https://user-images.githubusercontent.com/115221495/202408152-141baed9-f24a-47ad-a8c9-0102f9ae5606.jpg)
@@ -70,7 +77,7 @@ Using the core idea of [Kahn's algorithm](https://en.wikipedia.org/wiki/Topologi
 
 
 
-# 4. Time Estimation
+# 5. Time Estimation
 To estimate the time needed for developing our software, we will create 4 tables: one for server-side application, one for pilgrims, the other one for business owners and last but not least: for application owner. Then we will sum all values in another table.
 
 ## 4.1 Server estimation
