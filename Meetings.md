@@ -11,4 +11,9 @@ This time, we carefully read the provided requirement analysis in natural langua
 # MEETING #2 (08/11/2022)
 Duration: 30 minutes
 
-It was the first meeting after the break caused by holidays (Santa Tecla and All Saints Day). We've discussed parts we've managed to do up to this point and made an outline of tasks, which we are supposed to do this week. It includes creating use case diagrams, deciding how much time do we need for each Functional Requirement and how much money will our project cost. 
+It was the first meeting after the break caused by holidays (Santa Tecla and All Saints Day). We've discussed parts we've managed to do up to this point and made an outline of tasks, which we are supposed to do this week. It includes creating use case diagrams, deciding how much time do we need for each Functional Requirement and how much money will our project cost.
+
+# MEETING #3 (21/11/2022)
+Duration: 1 hour
+
+The meeting was done with Ismael, our professor, to ask him several doubts about the way we want to develop the application and how it can be done using UDP. We realized that the architecture we thought was not the intended one for the professor but, as long as everything is written down, he has no problem. After Ismael left, we spent a few more minutes discussing about the way we were going to proceed with the planification. Moreover, each one of use promised to work on Saturdays a couple of hours so that we can meet the deadline. This meeting was also useful for David, who has joined our team recently.
