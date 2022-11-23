@@ -12,6 +12,7 @@ In the implementation, special care must be taken when interacting with the data
 JDBC to perform this santizing are very verbose so, for another project, one of our team members developed a friendlier interface using Java 8 new feature lambda functions. His code is under the MIT license so as long as we credit him, we should be complying.
 
 A general overview of the system can be shown in the following diagram. If you need more datails, see the code because we don't use the diagrams for that.
+![design](https://user-images.githubusercontent.com/115180726/203639213-46df6c15-ce57-4e4a-a499-fa4e43a5b412.PNG)
 
 # Implementation
 
