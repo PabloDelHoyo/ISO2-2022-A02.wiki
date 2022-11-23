@@ -1,8 +1,9 @@
 # 1. ORGANIZATION AND ROLES
 Our team is comprised of five equally skilled software engineers. It was decided on the second meeting that Pablo del Hoyo Abad was going to be the secretary and Alberto Díaz Núñez the project leader. Moreover, in that meeting, we decided to work in groups in such a way that it is intended that each one works on parts which do not depend on each other. However, flexibility is not an issue for none of us so depending on the deadlines and the specific knowlege one person can have when implementing a concrete part, the groups may change their members. These are the teams.
 
-* Team 1: Pablo del Hoyo Abad, Maja Swierk and Alberto Díaz Núñez.
-* Team 2: Raúl Moya Campillos and Fernando Potenciano Santiago.
+* Team 1 (Requirements & Analysis): Pablo del Hoyo Abad and Raúl Moya Campillos
+* Team 2 (Design): Maja Swierk and David Carrobles Illán
+* Team 3 (Implementation & Testing): Alberto Díaz Núñez and Fernando Potenciano Santiago
 
 # 2. FUNCTIONAL REQUIREMENTS AND USE CASES
 ## 2.1 Customer needs
