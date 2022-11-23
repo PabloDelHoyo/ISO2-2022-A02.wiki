@@ -2,6 +2,7 @@
 In each iteration we will develop one functional requirement. Because we identified 9 functional requirements, we decided to create following branches:
 * 9 branches in total, 1 for **implementation** of each iteration (e.g. it1)
 * 9 branches in total, 1 for **testing** of each iteration (e.g. it1-testing)
+* 1 **documentation** branch for files needed for wiki
 * 1 **main** development branch - it's where the iterations get merged
 * 1 branch for **alpha** release
 * 1 branch for **beta** release
