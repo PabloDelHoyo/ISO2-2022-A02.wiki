@@ -65,9 +65,6 @@ Using the core idea of [Kahn's algorithm](https://en.wikipedia.org/wiki/Topologi
 The application will have a frontend and a backend. The frontend is the part of the system which all users face. This corresponds mainly to the User Interface (UI). On the other hand, all the bussiness logic is found on the backend. Everytime a user does one action in the frontend, 
 it is sent to the backend where specific business rules decide how to update the system state. Once it processed, the frontend is updated according to the result obtained from the backend.
 
-This has a major consequence to the way the development is going to be: you don't need to have implemented all the backend logic to start working on the the frontend. What is only needed is an interface, that is, the set of rules that every client communicating with the backend
-must follow in order to perform actions on the system. Therefore, when making the planification, the first step will consist on defining the set of methods the backend supports. Once we all have agreed on that, we can start working separately.
-
 # 4. Use Case Diagrams
 
 ![Pilgrimfy_admin](https://user-images.githubusercontent.com/115221495/202408140-d38273d5-5ec3-4ce8-bec5-d335727f6d8c.jpg)
@@ -80,7 +77,7 @@ must follow in order to perform actions on the system. Therefore, when making th
 # 5. Time Estimation
 To estimate the time needed for developing our software, we will create 4 tables: one for server-side application, one for pilgrims, the other one for business owners and last but not least: for application owner. Then we will sum all values in another table.
 
-## 4.1 Server estimation
+## 5.1 Server estimation
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
 |--|--|----|:--------:|:----:|:--------:|:------:|:--------------:|:-------:|
 |FR.1|UC1|Business information management|1|0.5|2|2|5|4|
@@ -93,7 +90,7 @@ To estimate the time needed for developing our software, we will create 4 tables
 |FR.8|UC8|Rating the businesses|2|1|1|3|3|3|
 |FR.9|UC9|Statistics generation and analysis|3|0.5|1|9|5|2|
 
-## 4.2 Pilgrims estimation (client)
+## 5.2 Pilgrims estimation (client)
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
 |--|--|----|:--------:|:----:|:--------:|:------:|:--------------:|:-------:|
 |FR.4|UC4|Login and registration|2|0.5|0.5|3|1|1|
@@ -102,7 +99,7 @@ To estimate the time needed for developing our software, we will create 4 tables
 |FR.7|UC7|Creating the blog|2|0.5|0.5|4|4|2|
 |FR.8|UC8|Rating the businesses|2|1|1|3|3|3|
 
-## 4.3 Business owners estimation (client)
+## 5.3 Business owners estimation (client)
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
 |--|--|----|:--------:|:----:|:--------:|:------:|:--------------:|:-------:|
 |FR.1|UC1|Business information management|1|0.5|1|1|4|3|
@@ -110,13 +107,13 @@ To estimate the time needed for developing our software, we will create 4 tables
 |FR.3|UC3|Making offers to pilgrims|4|0.5|1|5|5|3|
 |FR.4|UC4|Login and registration|2|0.5|0.5|3|1|1|
 
-## 4.4 Application owner estimation (client)
+## 5.4 Application owner estimation (client)
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
 |--|--|----|:--------:|:----:|:--------:|:------:|:--------------:|:-------:|
 |FR.4|UC4|Login and registration|2|0.5|0.5|3|1|1|
 |FR.9|UC9|Statistics generation and analysis|3|0.5|1|7|4|2|
 
-## 4.5 Overall estimation
+## 5.5 Overall estimation
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
 |--|--|----|:--------:|:----:|:--------:|:------:|:--------------:|:-------:|
 |FR.1|UC1|Business information management|1|1|3|3|9|7|
@@ -138,5 +135,5 @@ We will create three groups - one for Requirements and Analysis, one for Design 
 ![December calendar p.2](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal3.jpg?raw=true)
 ![Groups info](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal4.jpg?raw=true)
 
-# 5. UDP Budget
+# 6. UDP Budget
 
