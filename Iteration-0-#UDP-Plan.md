@@ -129,5 +129,10 @@ To estimate the time needed for developing our software, we will create 4 tables
 |FR.8|UC8|Rating the businesses|2|2|2|6|6|6|
 |FR.9|UC9|Statistics generation and analysis|3|1|2|16|9|4|
 
+![November calendar](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal1.jpg?raw=true)
+![December calendar p.1](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal2.jpg?raw=true)
+![December calendar p.2](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal3.jpg?raw=true)
+![Groups info](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal4.jpg?raw=true)
+
 # 5. UDP Budget
 
