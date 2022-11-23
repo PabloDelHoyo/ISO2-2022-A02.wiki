@@ -129,6 +129,10 @@ To estimate the time needed for developing our software, we will create 4 tables
 |FR.8|UC8|Rating the businesses|2|2|2|6|6|6|
 |FR.9|UC9|Statistics generation and analysis|3|1|2|16|9|4|
 
+The total number of hours needed for developing and testing our application amounts to 250. We are supposed to finish iterations on the 20th of December.
+
+We will create three groups - one for Requirements and Analysis, one for Design and one group for Implementation and Testing.
+
 ![November calendar](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal1.jpg?raw=true)
 ![December calendar p.1](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal2.jpg?raw=true)
 ![December calendar p.2](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal3.jpg?raw=true)
