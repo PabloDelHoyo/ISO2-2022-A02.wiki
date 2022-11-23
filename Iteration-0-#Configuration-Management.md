@@ -22,26 +22,26 @@ If the minor error occurs, it will be solved on corresponding testing branch and
 In this iteration we add the functionality of _business information management_. If there are N errors in the implementation, they will be fixed on the it1-testing branch and the number of the software version will change to 0.1.N.
 
 2. Iteration 2: v.0.1.0 -> v.0.2.0
-In this iteration we add the functionality of _communication with pilgrims._ If there are N errors in the implementation, they will be fixed on the it2-testing branch and the number of the software version will change to 0.2.N.
+In this iteration we add the functionality of _route management._ If there are N errors in the implementation, they will be fixed on the it2-testing branch and the number of the software version will change to 0.2.N.
 
 3. Iteration 3: v.0.2.0 -> v.0.3.0
-In this iteration we add the functionality of _making offers to pilgrims_. If there are N errors in the implementation, they will be fixed on the it3-testing branch and the number of the software version will change to 0.3.N.
+In this iteration we add the functionality of _communication with pilgrims_. If there are N errors in the implementation, they will be fixed on the it3-testing branch and the number of the software version will change to 0.3.N.
 
 4. Iteration 4: v.0.3.0 -> v.0.4.0
 In this iteration we add the functionality of _login and registration._ If there are N errors in the implementation, they will be fixed on the it4-testing branch and the number of the software version will change to 0.4.N.
 
 5. Iteration 5: v.0.4.0 -> v.0.5.0
-In this iteration we add the functionality of route management. If there are N errors in the implementation, they will be fixed on the it5-testing branch and the number of the software version will change to 0.5.N.
+In this iteration we add the functionality of _searching near businesses_. If there are N errors in the implementation, they will be fixed on the it5-testing branch and the number of the software version will change to 0.5.N.
 
 6. Iteration 6: v.0.5.0 -> v.0.6.0
-In this iteration we add the functionality of searching near businesses. If there are N errors in the implementation, they will be fixed on the it6-testing branch and the number of the software version will change to 0.6.N.
+In this iteration we add the functionality of _creating the blog_. If there are N errors in the implementation, they will be fixed on the it6-testing branch and the number of the software version will change to 0.6.N.
 
 7. Iteration 7: v.0.6.0 -> v.0.7.0
-In this iteration we add the functionality of creating the blog. If there are N errors in the implementation, they will be fixed on the it6-testing branch and the number of the software version will change to 0.7.N.
+In this iteration we add the functionality of _rating the businesses_. If there are N errors in the implementation, they will be fixed on the it6-testing branch and the number of the software version will change to 0.7.N.
 
 8. Iteration 8: v.0.7.0 -> v.0.8.0
-In this iteration we add the functionality of rating the businesses. If there are N errors in the implementation, they will be fixed on the it6-testing branch and the number of the software version will change to 0.8.N.
+In this iteration we add the functionality of _statistics generation and analysis_. If there are N errors in the implementation, they will be fixed on the it6-testing branch and the number of the software version will change to 0.8.N.
 
 9. Iteration 9: v.0.8.0 -> v.0.9.0
-In this iteration we add the functionality of statistics generation and analysis. If there are N errors in the implementation, they will be fixed on the it6-testing branch and the number of the software version will change to 0.9.N.
+In this iteration we add the functionality of _making offers to pilgrims_. If there are N errors in the implementation, they will be fixed on the it6-testing branch and the number of the software version will change to 0.9.N.
 
