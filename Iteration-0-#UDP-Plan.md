@@ -86,7 +86,7 @@ To estimate the time needed for developing our software, we will create 4 tables
 |FR.1|UC1|Business information management|1|0.5|2|2|5|4|
 |FR.2|UC2|Communication with pilgrims|2|1|2|5|5|3|
 |FR.3|UC3|Making offers to pilgrims|4|0.5|1|6|6|4|
-|FR.4|UC4|Login and registration|2|0.5|0.5|2|3|1.5|
+|FR.4|UC4|Login and registration|2|0.5|0.5|2|3|2|
 |FR.5|UC5|Route management|1|1|2|7|3|3|
 |FR.6|UC6|Searching near businesses|2|0.5|1|7|6|4|
 |FR.7|UC7|Creating the blog|2|0.5|0.5|6|5|4|
@@ -96,25 +96,25 @@ To estimate the time needed for developing our software, we will create 4 tables
 ## 4.2 Pilgrims estimation (client)
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
 |--|--|----|:--------:|:----:|:--------:|:------:|:--------------:|:-------:|
-|FR.4|UC4|Login and registration|2|0.5|0.5|2|3|2|
-|FR.5|UC5|Route management|1|1.5|2|2.5|3.5|2|
-|FR.6|UC6|Searching near businesses|2|2|1.5|3|4|2.5|
-|FR.7|UC7|Creating the blog|2|2|1.5|2.5|3|2|
-|FR.8|UC8|Rating the businesses|2|1.5|2|3|4.5|2.5|
+|FR.4|UC4|Login and registration|2|0.5|0.5|3|1|1|
+|FR.5|UC5|Route management|1|1|1|5|2|2|
+|FR.6|UC6|Searching near businesses|2|0.5|1|6|5|3|
+|FR.7|UC7|Creating the blog|2|0.5|0.5|4|4|2|
+|FR.8|UC8|Rating the businesses|2|1|1|3|3|3|
 
 ## 4.3 Business owners estimation (client)
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
 |--|--|----|:--------:|:----:|:--------:|:------:|:--------------:|:-------:|
-|FR.1|UC1|Business information management|1|1|3|4|5|3|
-|FR.2|UC2|Communication with pilgrims|2|2|3|3|6.5|4|
-|FR.3|UC3|Making offers to pilgrims|4|2|3|3|5|3|
-|FR.4|UC4|Login and registration|2|0.5|0.5|2|3|2|
+|FR.1|UC1|Business information management|1|0.5|1|1|4|3|
+|FR.2|UC2|Communication with pilgrims|2|1|1|4|3|2|
+|FR.3|UC3|Making offers to pilgrims|4|0.5|1|5|5|3|
+|FR.4|UC4|Login and registration|2|0.5|0.5|3|1|1|
 
 ## 4.4 Application owner estimation (client)
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
 |--|--|----|:--------:|:----:|:--------:|:------:|:--------------:|:-------:|
-|FR.4|UC4|Login and registration|2|0.5|0.5|2|3|2|
-|FR.9|UC9|Statistics generation and analysis|3|2|3|3.5|5|2|
+|FR.4|UC4|Login and registration|2|0.5|0.5|3|1|1|
+|FR.9|UC9|Statistics generation and analysis|3|0.5|1|7|4|2|
 
 ## 4.5 Overall estimation
 |FR|UC|Name|Priority|Reqs|Analysis|Design|Implementation|Testing|
