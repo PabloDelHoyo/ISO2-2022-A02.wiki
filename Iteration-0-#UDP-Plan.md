@@ -136,5 +136,5 @@ We will create three groups - one for the Requirements and Analysis, one for Des
 ![December calendar p.2](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal3.jpg?raw=true)
 ![Groups info](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal4.jpg?raw=true)
 
-# 6. UDP Budget
-
+# 6. Budget estimation
+Each member of our team has the same cost of working hour, which amounts to 25€. Iteration 0 costs 1000€, and the last iteration in which will be executed transition phase - 2000€. Assuming that our project does not require any additional expenses, the total cost of finishing our project will be 9250€ (25€ * 250h + 1000€ + 2000€).
