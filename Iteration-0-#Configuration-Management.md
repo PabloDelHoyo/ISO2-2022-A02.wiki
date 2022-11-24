@@ -46,3 +46,4 @@ In this iteration we add the functionality of _statistics generation and analysi
 9. Iteration 9: v.0.8.0 -> v.0.9.0
 In this iteration we add the functionality of _making offers to pilgrims_. If there are N errors in the implementation, they will be fixed on the it6-testing branch and the number of the software version will change to 0.9.N.
 
+After researching about Maven, we realized that there exist a conventions for projects using that tool to indicate that the code changes rapidly because it is under heavy development. The conventions is to label those version with SNAPSHOT. So, for example, a valid version tag would be 0.7.0-SNAPSHOT.
