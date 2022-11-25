@@ -137,7 +137,7 @@ We will create three groups - one for the Requirements and Analysis, one for Des
 ![Groups info](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal4.jpg?raw=true)
 
 ## 5.6 Calendar corrections
-* Implementation could not be finished on time on 24/11/2022 mainly because the research about Maven took longer than expected. To compensate it, we have taken away two hours from testing to give them to implementation.
+* Implementation could not be finished on time on 24/11/2022 mainly because the research about Maven took longer than expected. To compensate it, we have taken away two hours from testing to give them to implementation but we have increase it one with respect to the previous planification. Therefore, the day ends up with the planification done.
 
 # 6. Budget estimation
 Each member of our team has the same cost of working hour, which amounts to 25€. Each team consists of two members, so working hour for a team costs 50€. Iteration 0 costs 1000€, and the last iteration in which will be executed the transition phase - 2000€. Assuming that our project does not require any additional expenses, the total cost of finishing our project will be 15500€ (50€ * 250h + 1000€ + 2000€).
