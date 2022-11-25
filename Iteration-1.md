@@ -15,5 +15,7 @@ A general overview of the system can be shown in the following diagram. If you n
 ![design](https://user-images.githubusercontent.com/115180726/203639213-46df6c15-ce57-4e4a-a499-fa4e43a5b412.PNG)
 
 # Implementation
-
+Implementation was done by Alberto. He read what Pablo wrote and created a basic Maven project using the most simple
+archetype. Then, he copied and pasted Pablo's JDBC wrapper because, at that time, he did not know Maven existed so
+he does not have that component as a repository.
 # Testing 
