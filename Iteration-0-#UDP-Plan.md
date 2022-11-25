@@ -129,12 +129,15 @@ To estimate the time needed for developing our software, we will create 4 tables
 
 The total number of hours needed for developing and testing our application amounts to 250. We are supposed to finish iterations on the 20th of December.
 
-We will create three groups - one for the Requirements and Analysis, one for Design and one group for Implementation and Testing. Since the people in charge of the requirements and the analysis are also good at designing, sometimes they might help if the have nothing to do on that day. 
+We will create three groups - one for the Requirements and Analysis, one for Design and one group for Implementation and Testing. Since the people in charge of the requirements and the analysis are also good at designing, sometimes they might help if the have nothing to do on that day. The calendar shown here is the one that results after some corrections have been made.
 
 ![November calendar](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal1.jpg?raw=true)
 ![December calendar p.1](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal2.jpg?raw=true)
 ![December calendar p.2](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal3.jpg?raw=true)
 ![Groups info](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal4.jpg?raw=true)
+
+# 5.6 Calendar corrections
+* Implementation could not be finished on time on 24/11/2022 mainly because the research about Maven took longer than expected. To compensate it, we have taken away two hours from testing to give them to implementation.
 
 # 6. Budget estimation
 Each member of our team has the same cost of working hour, which amounts to 25€. Each team consists of two members, so working hour for a team costs 50€. Iteration 0 costs 1000€, and the last iteration in which will be executed the transition phase - 2000€. Assuming that our project does not require any additional expenses, the total cost of finishing our project will be 15500€ (50€ * 250h + 1000€ + 2000€).
