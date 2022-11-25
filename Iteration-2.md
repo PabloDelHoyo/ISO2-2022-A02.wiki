@@ -13,3 +13,6 @@ The entity ReadWriteComments implements the persistence.
 
 ![Analysis_UC2](https://user-images.githubusercontent.com/115221547/203869196-8f1b7de2-41e6-4b19-b8c7-0ee99ffd4e88.png)
 
+# Design
+All of what has been stated in the previous part can be met following this design.
+![designUC2](https://user-images.githubusercontent.com/115180726/204162890-6d3bc00c-9119-44d3-a729-afa08bcc183e.PNG)
