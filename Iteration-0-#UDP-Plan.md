@@ -136,7 +136,7 @@ We will create three groups - one for the Requirements and Analysis, one for Des
 ![December calendar p.2](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal3.jpg?raw=true)
 ![Groups info](https://github.com/PabloDelHoyo/ISO2-2022-A02/blob/documentation/it0/cal4.jpg?raw=true)
 
-# 5.6 Calendar corrections
+## 5.6 Calendar corrections
 * Implementation could not be finished on time on 24/11/2022 mainly because the research about Maven took longer than expected. To compensate it, we have taken away two hours from testing to give them to implementation.
 
 # 6. Budget estimation
