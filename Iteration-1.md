@@ -19,3 +19,5 @@ Implementation was done by Alberto. He read what Pablo wrote and created a basic
 archetype. Then, he copied and pasted Pablo's JDBC wrapper because, at that time, he did not know Maven existed so
 he does not have that component as a repository.
 # Testing 
+The test cases have been implemented using the framework JUnit. 
+Surprisingly, the code Alberto wrote passed all them in the first try.
