@@ -5,4 +5,7 @@ After a deep analysis of the requirements for this specific use case, we realize
 
 With that aspect in mind, the pilgrim should be able to first create a route and then add the stages along with the date the pilgrim will start it and the time it might take. In addition, every route has a difficulty level. Finally, all of this can be done in a sort of calendar.
 
+The above statements can be roughly summerized in the following diagram:
+![analysis_uc5](https://user-images.githubusercontent.com/115180726/204396515-fe53c741-09a7-4d49-b1e8-c134340cbf98.PNG)
+
 # Design
