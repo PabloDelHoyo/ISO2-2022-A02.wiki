@@ -17,3 +17,12 @@ It was the first meeting after the break caused by holidays (Santa Tecla and All
 Duration: 1 hour
 
 The meeting was done with Ismael, our professor, to ask him several doubts about the way we want to develop the application and how it can be done using UDP. We realized that the architecture we thought was not the intended one for the professor but, as long as everything is written down, he has no problem. After Ismael left, we spent a few more minutes discussing about the way we were going to proceed with the planification. Moreover, each one of use promised to work on Saturdays a couple of hours so that we can meet the deadline. This meeting was also useful for David, who has joined our team recently.
+
+# MEETING #4 (28/11/2022)
+Duration: 2 hours
+
+The main objective of this meeting was to establish the conventions that will be followed when using git and Github. We decided the following:
+* All changes must be accepted using a Pull Request, also those ones which want to be merged into a topic branch dedicated to an iteration.
+* There will be a release branch. Every Friday, the contents of main will be merged into release.
+* Once the test cases have been written for the code written in one iteration, the commits will be tagged using a lightweight git tag.
+* Pablo will be able to approve and merge Pull Requests, as long as it is not Pull Request on a topic branch dedicated to an iteration. Only Alberto can merge those.
