@@ -74,7 +74,6 @@ it is sent to the backend where specific business rules decide how to update the
 ![Pilgrimfy_prim](https://user-images.githubusercontent.com/115221495/202424885-a783c379-fc5b-44eb-8d63-999dc2be8cfb.jpg)
 
 
-
 # 5. Time Estimation
 To estimate the time needed for developing our software, we will create 4 tables: one for server-side application, one for pilgrims, the other one for business owners and last but not least: for application owner. Then we will sum all values in another table.
 
@@ -138,6 +137,7 @@ We will create three groups - one for the Requirements and Analysis, one for Des
 
 ## 5.6 Calendar corrections
 * Implementation could not be finished on time on 24/11/2022 mainly because the research about Maven took longer than expected. To compensate it, we have taken away two hours from testing to give them to implementation but we have increase it one with respect to the previous planification. Therefore, the day ends up with the planification done.
+* Some of us mistunderstood the calendar and started developing UC2 for the second iteration instead of UC5, which is the one that corresponded. After a deep analysis, we realized that, in fact, we can develop first UC2 and then UC5 because it can be seen that order is a valid topological order. Moreover, we think that the time estimations can be left untouched, so this change won't affect the cost nor the time this project is meant to finished.
 
 # 6. Budget estimation
 Each member of our team has the same cost of working hour, which amounts to 25€. Each team consists of two members, so working hour for a team costs 50€. Iteration 0 costs 1000€, and the last iteration in which will be executed the transition phase - 2000€. Assuming that our project does not require any additional expenses, the total cost of finishing our project will be 15500€ (50€ * 250h + 1000€ + 2000€).
