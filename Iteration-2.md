@@ -18,9 +18,9 @@ All of what has been stated in the previous part can be met following this desig
 ![designUC2](https://user-images.githubusercontent.com/115180726/204162890-6d3bc00c-9119-44d3-a729-afa08bcc183e.PNG)
 
 
-#Implementation
+# Implementation
 Once copied and pasted from Pablo's JDBC wrapper and  generated a simple maven project, take a look at the directory structure in Maven created under the simple directory, so we assure that our project’s source code and resources are placed under src/main. 
 In this case of our simple Java project this will consist of a few Java classes and some properties file.
 
-#Testing
+# Testing
 Instalation of a JUnit plugin in Eclipse where we choos what part to test,using pre and post actions in methods and classes, some exceptions are proven ,and passes all the tests.
