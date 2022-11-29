@@ -9,3 +9,5 @@ The ratings will be store and other users can see the average score of the bussi
 ![UC8-Analysis](https://user-images.githubusercontent.com/115221547/204576991-b10ee287-782b-485b-bccc-cfe1fa4cb231.png)
 
 The entity Ratings involves persistence.
+
+#Design
