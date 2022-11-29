@@ -10,4 +10,4 @@ The ratings will be store and other users can see the average score of the bussi
 
 The entity Ratings involves persistence.
 
-#Design
+# Design
