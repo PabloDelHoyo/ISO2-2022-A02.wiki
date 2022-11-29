@@ -2,7 +2,7 @@ In this iteration we will develop the functionality corresponds to UC2: "Communi
 
 # Requirements and Analysis
 
-The business owners can read and respond to pilgrim's comments. That means that they are able to review if they have new comments and also reply to any comments. The pilgrims can valorate the service offered by the business and give them a score that other users can see.
+The business owners can read and respond to pilgrim's comments. That means that they are able to review if they have new comments and also reply to any comments. The pilgrims can can make suggestions to the bussiness.
 
 The way in which they will communicate will be through a forum and to read the messages we will request the data to the database, which will be updated if there is a response or a new comment.
 
