@@ -12,3 +12,5 @@ The above statements can be roughly summerized in the following diagram: \
 Below diagram shows the general overview of the system and includes all requirements stated in the previous part. Domain package contains two classes: Route and Stage with attributes and methods necessary to meet specification.
 ![image](https://user-images.githubusercontent.com/115174681/204400545-72513d73-17f7-4a35-91d9-638bab118f09.png)
 
+# Implementation
+I create the new classes we need as it is show in the diagram so that the new functionality works and add it to the project.
