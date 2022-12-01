@@ -141,3 +141,7 @@ We will create three groups - one for the Requirements and Analysis, one for Des
 
 # 6. Budget estimation
 Each member of our team has the same cost of working hour, which amounts to 25€. Each team consists of two members, so working hour for a team costs 50€. Iteration 0 costs 1000€, and the last iteration in which will be executed the transition phase - 2000€. Assuming that our project does not require any additional expenses, the total cost of finishing our project will be 15500€ (50€ * 250h + 1000€ + 2000€).
+
+# 7. Notes
+* For iteration 3, my teammates forgot to set the base branch in the Pull Request opened to merge the changes in `it3/testing` to `it3/route-management` so it was set to `main`, the default. The problem is that, because of that, now `it3/testing` and `it3/route-management` contained the same commits to be merged to `main` except for the ones containing the testing in `it3/testing`. So when they merged `it3/testing` into `main`, the commits in `it3/route-management`
+were also merged. Github detected this and automatically closed `it3/route-management`. Since some tests failed, we decided to create a new branch from `main` called `it3/solve-bugs`, where the source code was modified so that it passed the test cases. Then a Pull Request was opened in that branch and then merged int `main`. This is done in this way because changes to `main` can only be done via Pull Request
