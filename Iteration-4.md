@@ -18,3 +18,4 @@ Below class diagram shows the overall design of the UC8. Functionalities include
 Implementation done following the design. No important decision had to be made when implementing it. I just modified the Bussiness class and add the rating panel.
 
 # Testing
+One exception was uncatch while testing.
