@@ -17,5 +17,6 @@ As all users (Administrator, Pilgrim and Business Owner) have the same attribute
 
 
 # Implementation
+The implementation of new classes we add in class diagram, with one difference, the two method of the class User: Login and Registration are implemented in a control class for authntication because I think is better to put it out of a persistent class in order to reduce the complexity of this class.
 
 # Testing
