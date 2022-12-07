@@ -9,6 +9,8 @@ All the functionality related to obtaining the geographical position and the cal
 
 What has been explained can be summarized with the following diagram: 
 
+![analysis_uc6](https://user-images.githubusercontent.com/115180726/206168569-e75a113d-038d-461a-88dd-0543e5fd73ca.PNG)
+
 # Design
 
 # Implementation
