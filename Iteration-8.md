@@ -13,3 +13,9 @@ This part is important for the owners of Pilgrimfy in order to make possible cha
 These aspects will be performed as wee can see in the following diagram:
 
 ![UC9- Statistics Generation](https://user-images.githubusercontent.com/115221547/207125255-15d39f1d-de3d-484c-8453-7a323f683c64.png)
+
+# Design
+Below diagram presents the overall design for UC9. The owners of the Pilgrimfy can obtain information about businesses, pilgrims and happy pilgrims (who gave rating 4 stars and higher) number. They also can generate analysis of the pilgrims' reviews (_generateAnalysis()_ method), which will print all crucial information and graphs, so that interpretation of the results will be as easy as possible. The _generateStatistics()_ method is meant for updating statistics.
+
+![image](https://user-images.githubusercontent.com/115174681/207320981-2313535f-3445-4438-a53b-82a6d7ffef1b.png)
+
