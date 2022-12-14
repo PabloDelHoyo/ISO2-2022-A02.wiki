@@ -15,3 +15,6 @@ The procedure to be carried out will be like we explain in this Static Class Dia
 # Design
 Below diagram presents the overall design of the UC7. User can have up to one blog with multiple entries. Photos uploaded by the user are stored in the list of objects of the class Photo. It is possible to add or delete both entries and images.
 ![image](https://user-images.githubusercontent.com/115174681/205712836-a0108671-14ac-4fbe-bd09-17f9738778d7.png)
+
+# Implementation
+In this iteration we do the necessary implementation to crate a blog which include a class call blog which store all the information of a blog and implements the methods addPhoto and addEntry, we also create a class photo in which we store all necessary information of a photo.
