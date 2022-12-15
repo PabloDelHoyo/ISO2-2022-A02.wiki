@@ -21,3 +21,4 @@ The diagram below presents the overall design for UC6. Each user has their locat
 In this iteration we implement two new classes NearBusinesses, Locationn and we add some attributes to business class.
 
 # Testing
+No errors found.
