@@ -1,0 +1,12 @@
+In this iteration we will develop the functionality associated to UC3: _Making offers to pilgrims_
+
+# Requirements and Analysis
+The offers have to be made to those users who have agreed on receiving them. As a consequence, this confirmation must be stored in the database as well. An offer has an issuer which, for this application, is a business and a receiver, which is a pilgrim. The offers should be send to the most active pilgrims, so the information gathered with `Statistic` should be used. The logic which controls which pilgrim receives which offer from different business owner should be stored in a separate class.
+
+What has been said can be summarized with the following diagram.
+
+# Design
+
+# Implementation
+
+# Testing
