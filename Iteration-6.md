@@ -18,3 +18,6 @@ Below diagram presents the overall design of the UC7. User can have up to one bl
 
 # Implementation
 In this iteration we do the necessary implementation to crate a blog which include a class call blog which store all the information of a blog and implements the methods addPhoto and addEntry, we also create a class photo in which we store all necessary information of a photo.
+
+#Testing
+No errors found.
