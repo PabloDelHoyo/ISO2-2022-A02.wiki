@@ -13,5 +13,6 @@ Below there is a diagram representing the overall design for the UC3. Class _Off
 ![image](https://user-images.githubusercontent.com/115174681/208152922-19048536-8d4d-4a2c-b899-2f106d603ac0.png)
 
 # Implementation
+Here we implemplent the classes with their corresponding attributes and methods for the part of the offers.
 
 # Testing
