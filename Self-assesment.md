@@ -1,6 +1,8 @@
 # Group assesment
 ### Course opinion
+
 ### Score
+Overall, we managed to work with Github as best as we could but this was not the only goal of the project so, as Pablo have said in his opinion, the group score should be smaller than what we initially thought we deserved. We have agreed that this project deserves a 7/10. 
 ### List of tips for next year's students
 We would recommend to every person who is going to take this course to learn
 git version control system with the aim to become an expert at it because, from
