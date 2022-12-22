@@ -3,8 +3,9 @@
 # Individually
 
 ## Pablo del Hoyo Abad
+### Course opinion
 ### Individual score
-### Lessons learned in this course
+### List of tips for next year's students
 
 
 # Course assesment
