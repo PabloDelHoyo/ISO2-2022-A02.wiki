@@ -27,7 +27,7 @@ and in the end, have a **working** application. In this way, every student can c
 their other projects with the way they have developed the application for the course. For that,
 the application has to be simpler.I believe that the main problem with a simulation of the 
 development of a sofware project is that you are not able to prove to
-yourself that you can get a running software in the end. As a consequence, most of will simply
+yourself that you can get a running software in the end. As a consequence, most of us will simply
 ignore most of what we have been taught until it is proven to us that those methods actually
 work in a practical way. Not everything that we have done is useless but, given the time invested, I think I could
 have got more of it.
