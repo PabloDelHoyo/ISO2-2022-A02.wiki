@@ -60,7 +60,8 @@ Finally, I think that the schedule of the subject makes us to start working with
 
 ## Fernando Potenciano Santiago
 ### Individual score
-At the beginning of the project, we thought that the main objective was to learn how to use git and work in group to learn how in real life this type of works flows. But at the end we saw that we had to consider more things relating with the architecture of the software and divide all parts in components. So, considering all of this I think my real mark would be around 7/10.
+Despite the fact that at the beginning of the project I didn't have much idea what we were doing and why we were doing what we were doing, as my vision has been enlarged I have been understanding the reason for the things we were doing, I think that the whole group and each Individually, one has had its small victories in the form of discoveries. Perhaps some of our problems have been due to the fact that it has been difficult for us to understand thinking as architects and not as construction workers. For example, we overdid ourselves in guiding our work based on technology. , which is a serious mistake .
+For this reason, I believe that a fair grade would be 7/10, but that is already the teacher's decision.
 ### What i have learned
 In my opinion the project is a very useful way to learn how to apply the Unified Development Process (PUD) as a developmen methodology and to further explore each of its phases, the use of tools such as maven or junit, regardless of whether they are applied to a specific programming language, allows a better understanding of how implementation and testing works and gives a twist on as we had become accustomed to working.
 Git, in turn, is a tool that, apart from being very useful, allows us to have an applied vision of what version management is really like.
