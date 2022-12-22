@@ -14,3 +14,8 @@ These are the employed technologies:
 * Java 8 for frontend and backend
 * Git for version control
 
+## Testing practice repositories:
+1st problem: https://github.com/manna8/ISO2-2022-A02-Testing-P1 (Raúl Moya Campillos and Maja Anna Swierk)
+2nd problem: https://github.com/PabloDelHoyo/ISO2-2022-A02-Testing-P2 (Pablo del Hoyo Abad)
+3rd problem: https://github.com/Alberto140/ISO2-2022-A02-Testing-P3 (Alberto Díaz Núñez and Fernando Potenciano Santiago)
+
