@@ -52,8 +52,10 @@ As I said before, what I have learned from this project is that the most importa
 
 ## Alberto Díaz Núñez
 ### Individual score
-
+At the beginning of the project, we thought that the main objective was to learn how to use git and work in group to learn how in real life this type of works flows. But at the end we saw that we had to consider more things relating with the architecture of the software and divide all parts in components. So, considering all of this I think my real mark would be around 7/10.
 ### What i have learned
+In this subject I learn how to plan and schedule a project considering all possible problems and the skills of each member of the group, and what is more important for me, work well in group following a plan which I think that in future in the base of a work. Also, I learn how to use git with the aim of Pablo who explain me that for the correct development of the project. 
+Finally, I think that the schedule of the subject makes us to start working without the necessary knowledge, and for me is important to teach how to use the tools we need and how to some of the parts before starting the project.
 
 
 # Course assesment
