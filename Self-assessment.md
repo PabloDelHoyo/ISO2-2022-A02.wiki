@@ -70,4 +70,13 @@ Last but not least, planning and having to follow it for the group to prosper ha
 
 Finally, I think that the schedule of the subject makes us to start working without the necessary knowledge, and for me is important to teach how to use the tools we need and how to some of the parts before starting the project.
 In this section I agree with most of my colleagues.
-# Course assesment
+
+## Maja Świerk
+### Individual score
+In the very beginning, working as a team was very difficult. Until the calendar has been filled out, the communication was very poor, no one had the faintest idea about what we were supposed to do. After the timeline has been created, the work went smoothly, we met each deadline. I believe that from this moment, each team member did more or less the same amount of work, although they were responsible for the different parts of the iteration (e.g. I was responsible for a design), thus I would give myself 7/10, just as the rest of my colleagues.
+
+### What I have learned
+Most importantly I've learned how git flow works in more complex projects developed by a bigger group of people. I didn't realize, that coordinating 6 people could be that difficult. It showed me, that without good planning, meeting deadlines and delivering a viable product is nearly impossible. 
+Although I would prefer developing an actual application, I understand that it wasn't the goal of this subject.
+
+# Course assessment
