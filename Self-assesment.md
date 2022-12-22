@@ -58,5 +58,15 @@ In this subject I learn how to plan and schedule a project considering all possi
 
 Finally, I think that the schedule of the subject makes us to start working without the necessary knowledge, and for me is important to teach how to use the tools we need and how to some of the parts before starting the project.
 
+## Fernando Potenciano Santiago
+### Individual score
+At the beginning of the project, we thought that the main objective was to learn how to use git and work in group to learn how in real life this type of works flows. But at the end we saw that we had to consider more things relating with the architecture of the software and divide all parts in components. So, considering all of this I think my real mark would be around 7/10.
+### What i have learned
+In my opinion the project is a very useful way to learn how to apply the Unified Development Process (PUD) as a developmen methodology and to further explore each of its phases, the use of tools such as maven or junit, regardless of whether they are applied to a specific programming language, allows a better understanding of how implementation and testing works and gives a twist on as we had become accustomed to working.
+Git, in turn, is a tool that, apart from being very useful, allows us to have an applied vision of what version management is really like.
+In addition, the design has helped us to consolidate and remember the concepts learned in ISO1 last year.
+Last but not least, planning and having to follow it for the group to prosper has allowed us, in my opinion, to get used to following a work flow and to develop other skills apart from the subject, such as time management in our day.
+
+Finally, I think that the schedule of the subject makes us to start working without the necessary knowledge, and for me is important to teach how to use the tools we need and how to some of the parts before starting the project.
 
 # Course assesment
