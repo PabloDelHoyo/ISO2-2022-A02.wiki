@@ -68,5 +68,5 @@ In addition, the design has helped us to consolidate and remember the concepts l
 Last but not least, planning and having to follow it for the group to prosper has allowed us, in my opinion, to get used to following a work flow and to develop other skills apart from the subject, such as time management in our day.
 
 Finally, I think that the schedule of the subject makes us to start working without the necessary knowledge, and for me is important to teach how to use the tools we need and how to some of the parts before starting the project.
-
+In this section I agree with most of my colleagues.
 # Course assesment
