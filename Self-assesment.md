@@ -1,5 +1,9 @@
 # Group assesment
 ### Course opinion
+There have been several difficulties when working as a group. On of them was that we did not know what to do and, when we asked for help, the answers were so vague that we felt frustated. We understand that there are several ways of doing the same thing clearer indication would have been more helpful. A repository example would have been very useful to reduce that frustration.
+
+Related to the project structure, we did not divide the application into components because we thought it is was not needed. We understand
+the concept of reusability and how it affects to time and money. We know that components can be implemented as Maven repositories which are later specified in the `pom.xml`. However, we thought that for this practice they were not necessary and we decided not to implement it mainly because doing a piece of software which is so general that it can be "plugged in" is very difficult and time consuming and, honestly, when we started to do it we did not have that time.
 
 ### Score
 Overall, we managed to work with Github as best as we could but this was not the only goal of the project so, as Pablo have said in his opinion, the group score should be smaller than what we initially thought we deserved. We have agreed that this project deserves a 7/10. 
