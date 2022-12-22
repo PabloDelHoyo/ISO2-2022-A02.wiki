@@ -1,11 +1,42 @@
 # Group assesment
-
+### Course opinion
+### Score
+### List of tips for next year's students
+We would recommend to every person who is going to take this course to learn
+git version control system with the aim to become an expert at it because, from
+my point of view, what really differentiate a software engineer from another is
+the amount of knowledge they have about the tools the need to use. We strongly believe
+that the quality of their design and decisions depends a lot on that. Moreover, we think
+that it would also be a good idea that they have a look at real repositories so that
+they start to get a a feel about how a real project is organized.
 # Individually
 
 ## Pablo del Hoyo Abad
 ### Course opinion
+From my point of view, this subject is very important for everyone who wants to develop software.
+There are a lot of things that a software engineer has to learn and this project has tried to
+cover all of them. I don't think this is a good idea. I think the course should be focused on
+mastering the basic elements (basic planning, learn deeply git, github, how to organize a Java project with Maven)
+and in the end, have a **working** application. In this way, every student can compare how they did
+their other projects with the way they have developed the application for the course. For that,
+the application has to be simpler.I believe that the main problem with a simulation of the 
+development of a sofware project is that you are not able to prove to
+yourself that you can get a running software in the end. As a consequence, most of will simply
+ignore most of what we have been taught until it is proven to us that those methods actually
+work in a practical way. Not everything that we have done is useless but, given the time invested, I think I could
+have got more of it.
+
+In summary, this project should change our mindset and changing people mindset can be really hard. For that
+you need to prove them that that way of thinking is actually benefitial for them.
+
+
 ### Individual score
-### List of tips for next year's students
+The goal of the project was misunderstood. We thought the main objective of the practice was
+to get familiar with Git flow but, when we were about to finish, we realized that the objectives 
+were broader. As a consequence, my score cannot be as high as I initially thought. For that reason,
+I think that I a deserve a 7/10. In that decision, it is taken into account the fact that 
+I had to spend a whole afternoon explaining to my teammates how git and Github work so that we could
+develop the project in a collaborative manner.
 
 ## Raul Moya Campillos
 ### Individual score
@@ -13,5 +44,3 @@ To begin with, it must be said that this project has been one of the most import
 ### What i have learned
 As I said before, what I have learned from this project is that the most important thing is to organize with your colleagues for the different tasks that must be carried out. Also, the meetings, in which we can all share ideas and resolve any doubts that each of us may have. In addition, I have learned new concepts that I thought that were different, for example testing or how to design a good budget for the project.
 # Course assesment
-
-# List of tips for next year students
